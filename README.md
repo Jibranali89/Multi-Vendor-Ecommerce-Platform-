@@ -1,2 +1,2 @@
-# Multi-Vendor-Ecommerce-Platform-
-Multi-Vendor Ecommerce Platform using Python Streamlit, FastApi, RestApi &amp; Mysql
+# Multivendor E-commerce (FastAPI + Streamlit + MySQL + Ollama)
+Built step by step. See STEP1.md for the current step.
